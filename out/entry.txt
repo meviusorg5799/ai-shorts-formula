@@ -1,1 +1,0 @@
-HOOK: alarm 06:00, wallet moved—'My AI traded while I slept?' CAPTIONS: word-by-word, bold bottom, yellow times/numbers. BEATS: 0-2 hook, 2-8 trades 02:00/03:30/05:00, 18 fail, 26 balance+tomorrow Q. TOOLS: ChatGPT/ElevenLabs/CapCut/Descript. SERIES: same locks, new night/Q.
